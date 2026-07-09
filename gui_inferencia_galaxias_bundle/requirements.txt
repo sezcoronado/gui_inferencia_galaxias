@@ -1,0 +1,8 @@
+# Dependencias para gui_inferencia_galaxias.py
+# Instalar con:  pip install -r requirements.txt
+tensorflow>=2.12
+pillow>=9.0
+pandas>=1.5
+numpy>=1.23
+# tkinter viene incluido con Python (no se instala vía pip).
+# En Linux, si falta:  sudo apt-get install python3-tk
